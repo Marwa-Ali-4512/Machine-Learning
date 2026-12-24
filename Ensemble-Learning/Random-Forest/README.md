@@ -2,7 +2,7 @@ Random Forest Experiments
 About
 This project explores Random Forest classification and compares it with Decision Tree and Support Vector Machine (SVM) on classification datasets.
 1. Heart Disease Dataset
-File: `heart\_cleveland\_upload.csv`
+File: `heart\\\_cleveland\\\_upload.csv`
 297 records and 13 input features.
 Target column: `condition`.
 Data split: 80% training and 20% testing, using stratification.
@@ -25,8 +25,8 @@ The notebook also contains code for SVM on the image dataset, but its result is 
 Tools
 Python, Pandas, NumPy, OpenCV, Matplotlib, Scikit-learn, Jupyter Notebook.
 How to Run
-Keep `heart\_cleveland\_upload.csv` in the same folder as the notebook.
+Keep `heart\\\_cleveland\\\_upload.csv` in the same folder as the notebook.
 Extract the Intel Image Classification dataset.
 Update the dataset paths in the notebook for your computer.
 Install the required libraries if they are not already installed.
-Run the cells.
+Run the
