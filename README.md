@@ -10,28 +10,40 @@ The purpose of this repository is to document my learning and practical implemen
 MachineLearning/
 │
 ├── Data Analysis Practice/
-│   ├── DataCleaning\_eda.py
+│   ├── DataCleaning_eda.py
 │   ├── matplotlibPractice.py
 │   ├── numpyPractice.py
 │   ├── pandasPractice.py
 │   └── students.csv
 │
 └── ML Practice/
-    ├── DataLeadkage.py
+    │
+    ├── DataLeakage.py
     ├── DecisionTree.py
     ├── LinearRegression.py
-    ├── LogesticRegression.py
+    ├── LogisticRegression.py
     ├── ModelComparison.py
     ├── OverFitting.py
     ├── TrainTestSplit.py
     │
-    └── ModelEvaluation/
-        ├── Accuracy.py
-        ├── ConfusionMatrix.py
-        ├── F1Score.py
-        ├── Precision.py
-        ├── Recall.py
-        └── ROCAUC.py
+    ├── ModelEvaluation/
+    │   ├── Accuracy.py
+    │   ├── ConfusionMatrix.py
+    │   ├── F1Score.py
+    │   ├── Precision.py
+    │   ├── Recall.py
+    │   └── ROCAUC.py
+    │
+    └── Projects/
+        │
+        ├── 01-Multiple-Linear-Regression/
+        │   ├── README.md
+        │   ├── multiple_linear_regression.ipynb
+        │   └── multiple_linear_regression_dataset.csv
+        │
+        └── 02-Random-Forest-Image-Classification/
+            ├── README.md
+            └── random_forest.ipynb
 ```
 
 ## 1\. Data Analysis Practice
