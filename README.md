@@ -36,12 +36,12 @@ MachineLearning/
     │
     └── Projects/
         │
-        ├── 01-Multiple-Linear-Regression/
+        ├── Multiple-Linear-Regression/
         │   ├── README.md
         │   ├── multiple_linear_regression.ipynb
         │   └── multiple_linear_regression_dataset.csv
         │
-        └── 02-Random-Forest-Image-Classification/
+        └── Random-Forest-Image-Classification/
             ├── README.md
             └── random_forest.ipynb
 ```
